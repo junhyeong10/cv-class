@@ -97,7 +97,7 @@ class Config:
 
         # 학습 하이퍼파라미터 설정
         self.BATCH_SIZE = 32
-        self.NUM_EPOCHS = 50
+        self.NUM_EPOCHS = 10
         self.LEARNING_RATE = 1e-3
         self.NUM_WORKERS = 0
 
